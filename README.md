@@ -1,6 +1,6 @@
 ### Building practical web apps, relational databases, and AI-assisted workflows that solve real operational needs.
 
-[Portfolio](https://abrahan-parra.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abrahan-parra-09ab042a8/) · Email: abrahanparra95@gmail.com
+[![Portfolio](https://img.shields.io/badge/Portfolio-abrahan--parra.vercel.app-181717?style=flat-square&logo=vercel&logoColor=white)](https://abrahan-parra.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abrahan%20Parra-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrahan-parra-09ab042a8/) [![Email](https://img.shields.io/badge/Email-abrahanparra95%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abrahanparra95@gmail.com)
 
 ---
 
@@ -20,6 +20,4 @@
 * **Languages:** PHP, JavaScript, C#, SQL
 * **Frameworks & UI:** Laravel, Blade, Tailwind CSS, HTML, CSS
 * **Databases & APIs:** MySQL, SQLite, Relational Database Design, REST APIs
-* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance & tech support
-```
-
+* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance & tech support[cite: 3]
