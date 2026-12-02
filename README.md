@@ -1,8 +1,23 @@
-# @ajpa11 — Abrahan Parra
+### Building practical web apps, relational databases, and AI-assisted workflows that solve real operational needs.
 
-Full-stack web developer in training and T.S.U. in Informatics student focused on PHP, Laravel, SQL (MySQL/SQLite), Tailwind CSS, JavaScript, and AI-assisted workflows.
+[![Portfolio](https://img.shields.io/badge/Portfolio-abrahan--parra.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://abrahan-parra.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abrahan%20Parra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrahan-parra-09ab042a8/)
+[![Email](https://img.shields.io/badge/Email-abrahanparra95%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abrahanparra95@gmail.com)
 
-Estudiante de T.S.U. en Informática enfocado en desarrollo web con PHP, Laravel, SQL (MySQL/SQLite), Tailwind CSS, JavaScript y flujos asistidos por IA.
+---
 
-- **EN:** Building real-world apps (such as a 115-unit condominium manager in Laravel/SQLite), practicing relational database modeling, and expanding skills in C# and REST APIs. Pronouns: He/Him. Contact: `abrahanparra95@gmail.com`.
-- **ES:** Desarrollando aplicaciones prácticas (como un sistema de gestión de condominios de 115 inmuebles en Laravel/SQLite), modelado relacional y profundizando en C# y APIs REST. Pronombres: Él. Contacto: `abrahanparra95@gmail.com`.
+### About
+
+* 💻 **Now:** T.S.U. in Informatics student at IUJO Barquisimeto, focused on full-stack web development with **PHP, Laravel, SQL, and Tailwind CSS**.
+* 🛠️ **Experience & Projects:** Built practical solutions including a **115-unit condominium management system (`condominio-app`)**, an audiovisual services management app, and a veterinary clinic system (**Clinivet, C.A.**) from requirements gathering to relational modeling.
+* 🤖 **AI & Workflow:** Applying **Google AI Essentials** and **Claude Code** workflows alongside REST APIs, relational database design, and technical support.
+* 📍 **Barquisimeto / Cabudare, Venezuela** · Open to software development & support opportunities · **ES** Native · **EN** Working proficiency.
+
+---
+
+### Tech Stack
+
+* **Languages:** PHP, JavaScript, C#, SQL
+* **Frameworks & UI:** Laravel, Blade, Tailwind CSS, HTML, CSS
+* **Databases & APIs:** MySQL, SQLite, Relational Database Design, REST APIs
+* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted development workflows, PC maintenance & tech support[cite: 3]
