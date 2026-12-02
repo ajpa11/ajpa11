@@ -1,6 +1,6 @@
 ### Building practical web apps, relational databases, and AI-assisted workflows that solve real operational needs.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ABRAHAN--PARRA.VERCEL.APP-181717?style=flat-square&logo=vercel&logoColor=white)](https://abrahan-parra.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-ABRAHAN%20PARRA-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrahan-parra-09ab042a8/) [![Email](https://img.shields.io/badge/EMAIL-ABRAHANPARRA95%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abrahanparra95@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ABRAHAN--PARRA.VERCEL.APP-181717?style=flat-square&logo=vercel&logoColor=white)](https://abrahan-parra.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-ABRAHAN%20PARRA-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrahan-parra-09ab042a8/) [![Email](https://img.shields.io/badge/EMAIL-Abrahanparra95@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abrahanparra95@gmail.com)
 
 ---
 
