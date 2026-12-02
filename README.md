@@ -6,18 +6,19 @@
 
 ### About
 
-* **Now:** T.S.U. in Informatics student at IUJO Barquisimeto, focused on full-stack web development with PHP, Laravel, SQL, and Tailwind CSS.
-  * Building practical systems including a 115-unit condominium manager (`condominio-app`), an audiovisual services app, and a veterinary clinic system (Clinivet, C.A.).
-* **Focus:** Relational database design, REST APIs, requirements gathering, and practical AI-assisted workflows.
-* **How I work:** Breaking problems down clearly, structuring clean relational schemas, and iterating fast with modern tools and AI.
-  * Applying Google AI Essentials and Claude Code workflows alongside PC maintenance and technical support.
-* **Location & Languages:** Barquisimeto / Cabudare, Venezuela · Open to software development and support roles · ES (native) · EN (working proficiency)
+- **Now:** Computer Science student (3-year Associate Degree / TSU) at IUJO Barquisimeto, focused on full-stack web development with PHP, Laravel, SQL, and Tailwind CSS.
+  - Building practical systems including a 115-unit condominium manager (`condominio-app`), an audiovisual services app, and a veterinary clinic system (Clinivet, C.A.).
+- **Education:** Associate Degree in Computer Science (3-Year Technical Program / TSU en Informática) · Instituto Universitario Jesús Obrero (IUJO) — Barquisimeto, Venezuela.
+- **Focus:** Relational database design, REST APIs, requirements gathering, and practical AI-assisted workflows.
+- **How I work:** Breaking problems down clearly, structuring clean relational schemas, and iterating fast with modern tools and AI.
+  - Applying Google AI Essentials and Claude Code workflows alongside PC maintenance and technical support.
+- **Location & Languages:** Barquisimeto / Cabudare, Venezuela · Open to software development and support roles · ES (native) · EN (working proficiency)
 
 ---
 
 ### Tech Stack
 
-* **Languages:** PHP, JavaScript, C#, SQL
-* **Frameworks & UI:** Laravel, Blade, Tailwind CSS, HTML, CSS
-* **Databases & APIs:** MySQL, SQLite, Relational Database Design, REST APIs
-* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance & tech support.
+- **Languages:** PHP, JavaScript, C#, SQL
+- **Frameworks & UI:** Laravel, Blade, Tailwind CSS, HTML, CSS
+- **Databases & APIs:** MySQL, SQLite, Relational Database Design, REST APIs
+- **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance & tech support.
