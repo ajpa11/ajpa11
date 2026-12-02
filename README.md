@@ -1,15 +1,17 @@
 ### Building practical web apps, relational databases, and AI-assisted workflows that solve real operational needs.
 
-[Portfolio](https://abrahan-parra.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abrahan-parra-09ab042a8/) · [Email](mailto:abrahanparra95@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ABRAHAN--PARRA.VERCEL.APP-181717?style=flat-square&logo=vercel&logoColor=white)](https://abrahan-parra.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-ABRAHAN%20PARRA-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrahan-parra-09ab042a8/) [![Email](https://img.shields.io/badge/EMAIL-ABRAHANPARRA95%40GMAIL.COM-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abrahanparra95@gmail.com)
 
 ---
 
 ### About
 
 * **Now:** T.S.U. in Informatics student at IUJO Barquisimeto, focused on full-stack web development with PHP, Laravel, SQL, and Tailwind CSS.
-* **Projects & Experience:** Built practical solutions including a 115-unit condominium management system (`condominio-app`), an audiovisual services management app, and a veterinary clinic system (Clinivet, C.A.) from requirements gathering to relational modeling.
-* **AI & Workflow:** Applying Google AI Essentials and Claude Code workflows alongside REST APIs, relational database design, and technical support.
-* **Location & Languages:** Barquisimeto / Cabudare, Venezuela · Open to software development and support roles · Spanish (native), English (working proficiency).
+  * Building practical systems including a 115-unit condominium manager (`condominio-app`), an audiovisual services app, and a veterinary clinic system (Clinivet, C.A.).
+* **Focus:** Relational database design, REST APIs, requirements gathering, and practical AI-assisted workflows.
+* **How I work:** Breaking problems down clearly, structuring clean relational schemas, and iterating fast with modern tools and AI.
+  * Applying Google AI Essentials and Claude Code workflows alongside PC maintenance and technical support.
+* **Location & Languages:** Barquisimeto / Cabudare, Venezuela · Open to software development and support roles · ES (native) · EN (working proficiency)
 
 ---
 
@@ -18,6 +20,5 @@
 * **Languages:** PHP, JavaScript, C#, SQL
 * **Frameworks & UI:** Laravel, Blade, Tailwind CSS, HTML, CSS
 * **Databases & APIs:** MySQL, SQLite, Relational Database Design, REST APIs
-* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance and tech support
-```[cite: 3]
-
+* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance & tech support
+```
