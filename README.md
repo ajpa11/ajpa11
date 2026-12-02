@@ -1,18 +1,8 @@
-👋 Hi, I’m @ajpa11, a student eager to learn and contribute to exciting projects.
+# @ajpa11 — Abrahan Parra
 
-👀 I’m interested in web development, machine learning, and open-source projects.
+Full-stack web developer in training and T.S.U. in Informatics student focused on PHP, Laravel, SQL (MySQL/SQLite), Tailwind CSS, JavaScript, and AI-assisted workflows.
 
-🌱 I’m currently learning front-end technologies like HTML, CSS, and JavaScript, as well as exploring Python for data analysis.
+Estudiante de T.S.U. en Informática enfocado en desarrollo web con PHP, Laravel, SQL (MySQL/SQLite), Tailwind CSS, JavaScript y flujos asistidos por IA.
 
-💡 I’m looking to collaborate on projects that challenge me and help me grow as a developer.
-
-📫 How to reach me: Feel free to connect with me on LinkedIn (insert your LinkedIn profile link here) or drop me an email at [your email address].
-
-😄 Pronouns: He/Him
-
-⚡ Fun fact: I love experimenting with new coding languages and frameworks to expand my skill set!
-
-<!---
-ajpa11/ajpa11 is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- **EN:** Building real-world apps (such as a 115-unit condominium manager in Laravel/SQLite), practicing relational database modeling, and expanding skills in C# and REST APIs. Pronouns: He/Him. Contact: `abrahanparra95@gmail.com`.
+- **ES:** Desarrollando aplicaciones prácticas (como un sistema de gestión de condominios de 115 inmuebles en Laravel/SQLite), modelado relacional y profundizando en C# y APIs REST. Pronombres: Él. Contacto: `abrahanparra95@gmail.com`.
