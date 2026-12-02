@@ -20,4 +20,4 @@
 * **Languages:** PHP, JavaScript, C#, SQL
 * **Frameworks & UI:** Laravel, Blade, Tailwind CSS, HTML, CSS
 * **Databases & APIs:** MySQL, SQLite, Relational Database Design, REST APIs
-* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance & tech support[cite: 3]
+* **Tools & AI:** Git, GitHub, Claude Code, AI-assisted workflows, PC maintenance & tech support.
