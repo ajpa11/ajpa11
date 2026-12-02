@@ -8,7 +8,7 @@
 
 - **Now:** Computer Science student (3-year Associate Degree / TSU) at IUJO Barquisimeto, focused on full-stack web development with PHP, Laravel, SQL, and Tailwind CSS.
   - Building practical systems including a 115-unit condominium manager (`condominio-app`), an audiovisual services app, and a veterinary clinic system (Clinivet, C.A.).
-- **Education:** Associate Degree in Computer Science (3-Year Technical Program / TSU en Informática) · Instituto Universitario Jesús Obrero (IUJO) — Barquisimeto, Venezuela.
+
 - **Focus:** Relational database design, REST APIs, requirements gathering, and practical AI-assisted workflows.
 - **How I work:** Breaking problems down clearly, structuring clean relational schemas, and iterating fast with modern tools and AI.
   - Applying Google AI Essentials and Claude Code workflows alongside PC maintenance and technical support.
